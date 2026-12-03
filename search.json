@@ -543,14 +543,14 @@
     "href": "math_stat_shared/stat_links.html",
     "title": "External materials",
     "section": "",
-    "text": "Table for the standard normal distribution values: 🔮.\nTables for the Student’s t-distribution values: ➡, and ➡.\nCalculator of the t-score: 💻.\n\n\n\n\n\nMIT brief but well-written review on joint distributions\nNice introductory coverage of confidence intervals\nNote that in the subtopic “Comparing Two Means” there is given the most complicated case, when we do not know variances \\(\\sigma_1^2\\) and \\(\\sigma_2^2\\) of two populations, moreover they may not be equal to each other. We didn’t cover this case, and it’s better here to follow our materials.\nNice introductory coverage of hypothesis testing, which can help you to look at the HT from slightly another position of the different author. Please, also note here, that there is not full coverage of the subtopic “Tests on Differences of Population Means”. It is better here, as well, to follow our materials.\nYou can find interesting articles on the website statisticsbyjim.com. Among others I can recommend one graphically representing \\(\\alpha\\) and \\(p\\)-values, article about how hypothesis testing works in general, and the article devoted to significance levels."
+    "text": "Student’s (t) critical values: t-dist-table.pdf.\nConfidence intervals cookbook, 2026: ci_cookbook_2026.pdf.\nTable for the standard normal distribution values: 🔮.\nTables for the Student’s t-distribution values: ➡, and ➡.\nCalculator of the t-score: 💻.\n\n\n\n\n\nMIT brief but well-written review on joint distributions\nNice introductory coverage of confidence intervals\nNote that in the subtopic “Comparing Two Means” there is given the most complicated case, when we do not know variances \\(\\sigma_1^2\\) and \\(\\sigma_2^2\\) of two populations, moreover they may not be equal to each other. We didn’t cover this case, and it’s better here to follow our materials.\nNice introductory coverage of hypothesis testing, which can help you to look at the HT from slightly another position of the different author. Please, also note here, that there is not full coverage of the subtopic “Tests on Differences of Population Means”. It is better here, as well, to follow our materials.\nYou can find interesting articles on the website statisticsbyjim.com. Among others I can recommend one graphically representing \\(\\alpha\\) and \\(p\\)-values, article about how hypothesis testing works in general, and the article devoted to significance levels."
   },
   {
     "objectID": "math_stat_shared/stat_links.html#tables-and-cdf-calculation-tools",
     "href": "math_stat_shared/stat_links.html#tables-and-cdf-calculation-tools",
     "title": "External materials",
     "section": "",
-    "text": "Table for the standard normal distribution values: 🔮.\nTables for the Student’s t-distribution values: ➡, and ➡.\nCalculator of the t-score: 💻."
+    "text": "Student’s (t) critical values: t-dist-table.pdf.\nConfidence intervals cookbook, 2026: ci_cookbook_2026.pdf.\nTable for the standard normal distribution values: 🔮.\nTables for the Student’s t-distribution values: ➡, and ➡.\nCalculator of the t-score: 💻."
   },
   {
     "objectID": "math_stat_shared/stat_links.html#recommended-external-information-sources",
