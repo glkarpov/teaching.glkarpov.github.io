@@ -3,6 +3,7 @@ project:
   output-dir: _site
   resources:
     - "*.pdf"
+    - "math_stat_shared/materials"
     - "*.png"
     - "*.jpg"
     - "*.jpeg"
