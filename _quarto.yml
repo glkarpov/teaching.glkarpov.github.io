@@ -1,9 +1,11 @@
 project:
   type: website
   output-dir: _site
+  render:
+    - "**/*.md"
   resources:
     - "*.pdf"
-    - "math_stat_shared/materials"
+    - "math_stat_shared/materials/*.pdf"
     - "*.png"
     - "*.jpg"
     - "*.jpeg"
