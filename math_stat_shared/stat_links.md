@@ -9,9 +9,10 @@ nav_exclude: true
 
 1. Student's \(t\) critical values: [t-dist-table.pdf](materials/t-dist-table.pdf).
 2. Confidence intervals cookbook, 2026: [ci_cookbook_2026.pdf](materials/ci_cookbook_2026.pdf).
-3. Table for the standard normal distribution values: [🔮](http://statcalculators.com/z-score-table-standard-normal-distribution/).
-4. Tables for the Student's t-distribution values: [➡](https://www.statology.org/how-to-read-t-distribution-table/), and [➡](https://www.tdistributiontable.com/).
-5. Calculator of the t-score: [💻](https://stattrek.com/online-calculator/t-distribution.aspx).
+3. Hypothesis testing cookbook, 2026: [ht_cookbook_2026.pdf](materials/ht_cookbook_2026.pdf).
+4. Table for the standard normal distribution values: [🔮](http://statcalculators.com/z-score-table-standard-normal-distribution/).
+5. Tables for the Student's t-distribution values: [➡](https://www.statology.org/how-to-read-t-distribution-table/), and [➡](https://www.tdistributiontable.com/).
+6. Calculator of the t-score: [💻](https://stattrek.com/online-calculator/t-distribution.aspx).
 
 ## Recommended external information sources
 
